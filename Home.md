@@ -2,9 +2,9 @@ Bem vindo ao Wiki do repositório [softplan-desafio-fullstack-diogenes-zilli](ht
 
 Para instruções de como executar o projeto, clique aqui.
 
-[1. Home](https://github.com/diogeneszilli/softplan-desafio-fullstack-diogenes-zilli/wiki)
-[2. Ferramentas de desenvolvimento](https://github.com/diogeneszilli/softplan-desafio-fullstack-diogenes-zilli/wiki/Ferramentas-de-desenvolvimento)
-[3. Executar o projeto](https://github.com/diogeneszilli/softplan-desafio-fullstack-diogenes-zilli/wiki/Executar-projeto)
+1. [Home](https://github.com/diogeneszilli/softplan-desafio-fullstack-diogenes-zilli/wiki)
+2. [Ferramentas de desenvolvimento](https://github.com/diogeneszilli/softplan-desafio-fullstack-diogenes-zilli/wiki/Ferramentas-de-desenvolvimento)
+3. [Executar o projeto](https://github.com/diogeneszilli/softplan-desafio-fullstack-diogenes-zilli/wiki/Executar-projeto)
 4. Regras de negócio
 5. Diferenciais
 6. Documentação de API's
