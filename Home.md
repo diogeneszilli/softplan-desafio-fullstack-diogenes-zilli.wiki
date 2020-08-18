@@ -5,7 +5,7 @@ Para instruções de como executar o projeto, clique aqui.
 1. [Home](https://github.com/diogeneszilli/softplan-desafio-fullstack-diogenes-zilli/wiki)
 2. [Ferramentas de desenvolvimento](https://github.com/diogeneszilli/softplan-desafio-fullstack-diogenes-zilli/wiki/Ferramentas-de-desenvolvimento)
 3. [Executar o projeto](https://github.com/diogeneszilli/softplan-desafio-fullstack-diogenes-zilli/wiki/Executar-projeto)
-4. Regras de negócio
+4. [Regras de negócio](https://github.com/diogeneszilli/softplan-desafio-fullstack-diogenes-zilli/wiki/4.-Regras-de-neg%C3%B3cio)
 5. Diferenciais
 6. Documentação de API's
 7. Stack utilizada
